@@ -2,7 +2,7 @@ Mono Tools
 --
 Mono debugging, xbuild, pdb2mdb & MoMA integration for Visual Studio.
 
-![MonoTools](https://github.com/simonegli8/MonoTools/releases/download/2.0/Screenshot.png)
+![MonoTools](https://cloud.githubusercontent.com/assets/2488116/16385176/13a01144-3c8c-11e6-998c-868431282386.png)
 
 XBuild
 ---
