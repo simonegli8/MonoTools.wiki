@@ -2,6 +2,8 @@ Mono Tools
 --
 Mono debugging, xbuild, pdb2mdb & MoMA integration for Visual Studio.
 
+![MonoTools](https://github.com/simonegli8/MonoTools/releases/download/2.0/Screenshot.png)
+
 XBuild
 ---
 With the xbuild entries you can run XBuild on your solution or project. The error reporting is not perfect, but should work. Usually you won't use xbuild, but normal build with the pdb2mdb option, because this is of course 100% compatible to MSBuild, for example when you use custom build tasks in your projects. You only build with XBuild to check for compatibility issues at compile time, but a normal build with pdb2mdb will run perfectly on Mono.
